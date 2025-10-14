@@ -23,34 +23,50 @@
 */
 
 // the setup function runs once when you press reset or power the board
-const int rLEDPin= 3;
-const int rLEDPin= 4;
-const int rLEDPin= 5;
+const int rLEDPin = 3;
+const int gLEDPin = 4;
+const int bLEDPin = 5;
 
 void setup() {
-  // initialize digital pin LED_BUILTIN as an output.
   pinMode(rLEDPin, OUTPUT);
-  pinMode(rLEDPin, OUTPUT);
-  pinMode(rLEDPin, OUTPUT);
-  
-
+  pinMode(gLEDPin, OUTPUT);
+  pinMode(bLEDPin, OUTPUT);
 }
 
-// the loop function runs over and over again forever
 void loop() {
   // red
-  digitalWrite(rLEDPin,LOW);
-  digitalWrite(rLEDPin,HIGH);
-  digitalWrite(rLEDPin,HIGH);
+  digitalWrite(rLEDPin, LOW);
+  digitalWrite(gLEDPin, HIGH);
+  digitalWrite(bLEDPin, HIGH); 
+  delay(1000); 
+
+// turn off
+  digitalWrite(rLEDPin, HIGH);
+  digitalWrite(gLEDPin, HIGH);
+  digitalWrite(bLEDPin, HIGH);
+  delay(1000);  
+
+// green
+
+  digitalWrite(rLEDPin, HIGH);
+  digitalWrite(gLEDPin, LOW);
+  digitalWrite(bLEDPin, HIGH); 
   delay(1000);
-  //turn off
-  digitalWrite(rLEDPin, HIGH); 
+
+// turn off
   digitalWrite(rLEDPin, HIGH);
+  digitalWrite(gLEDPin, HIGH);
+  digitalWrite(bLEDPin, HIGH);
+  delay(1000);
+
+  // blue
   digitalWrite(rLEDPin, HIGH);
-  delay(1000);                      
-  //green
-  digitalWrite(rLEDPin,HIGH);
-  digitalWrite(rLEDPin,LOW);
-  digitalWrite(rLEDPin,HIGH);
+  digitalWrite(gLEDPin, HIGH);
+  digitalWrite(bLEDPin, LOW); 
+  delay(1000);
+// turn off
+  digitalWrite(rLEDPin, HIGH);
+  digitalWrite(gLEDPin, HIGH);
+  digitalWrite(bLEDPin, HIGH);
   delay(1000);
 }
